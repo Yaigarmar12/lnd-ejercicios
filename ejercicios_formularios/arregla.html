@@ -1,32 +1,69 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Formulario corregido</title>
 </head>
 <body>
-    <!--Arreglo de formulario-->
-        <form method="post">
-        <label for="usuario">Usuario:</label>
+
+    <h1>Formulario de registro</h1>
+
+    <form method="post">
+
+        <label for="user">Usuario:</label>
         <input type="text" id="user" name="usuario">
 
+        <!-- Error 1: el for del label debe coincidir
+             con el id del input. -->
+
+        <br><br>
+
         <label for="clave">Contraseña:</label>
-        <input type="text" id="clave" name="clave">
+        <input type="password" id="clave" name="clave">
+
+        <!-- Error 2: la contraseña debe utilizar
+             type="password" para ocultar los caracteres. -->
+
+        <br><br>
 
         <label for="correo">Correo:</label>
-        <input type="text" id="correo">
+        <input type="email" id="correo" name="correo">
+
+        <!-- Error 3: faltaba name="correo", necesario
+             para enviar el dato al servidor.
+             Error 4: el correo debe utilizar type="email". -->
+
+        <br><br>
 
         <p>Tipo de cuenta:</p>
-        <input type="radio" id="gratis" name="gratis" value="gratis">
+
+        <input type="radio" id="gratis"
+               name="tipo_cuenta" value="gratis">
         <label for="gratis">Gratuita</label>
-        <input type="radio" id="premium" name="premium" value="premium">
+
+        <input type="radio" id="premium"
+               name="tipo_cuenta" value="premium">
         <label for="premium">Premium</label>
 
+        <!-- Error 5: los dos radio deben compartir
+             el mismo name para que solo se pueda
+             seleccionar una opción. -->
+
+        <br><br>
+
         <label for="bio">Sobre ti:</label>
-        <textarea id="bio" name="bio">
+
+        <textarea id="bio" name="bio"></textarea>
+
+        <!-- Error 6: faltaba cerrar correctamente
+             el elemento textarea. -->
+
+        <br><br>
 
         <button type="submit">Registrarme</button>
-</form>
+
+    </form>
+
 </body>
 </html>
