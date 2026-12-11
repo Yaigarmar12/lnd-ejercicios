@@ -6,6 +6,58 @@
     <title>Document</title>
 </head>
 <body>
+    <h3>Encuesta de satisfacción</h3>
     
+    <p>Por favor, complete la siguiente encuesta para ayudarnos a mejorar nuestros servicios.</p>
+    <form action="#" method="post">
+        <label for="curso">¿En qué curso estuvo?</label>
+        <select id="curso" name="curso">
+            <option value="informatica">Informática básica</option>
+            <option value="programacion">Programación web</option>
+            <option value="redes">Redes informáticas y seguridad</option>
+            <option value="ciberseguridad">Ciberseguridad</option>
+            <option value="inteligencia_artificial">Inteligencia artificial</option>
+        </select>
+
+        <br><br>
+
+        <label for="satisfacción">¿Qué curso le pareció más útil?</label>
+        
+        <br>
+        <input type="checkbox" name="informatica" id="informatica" value="informatica">Informática básica
+        <label for="informatica" >Informática básica</label>
+        
+        <br>
+        <input type="checkbox" name="programacion" id="programacion" value="programacion">Programación web
+        <label for="programacion" >Programación web</label>
+        
+        <br>
+        <input type="checkbox" name="redes" id="redes" value="redes">Redes informáticas y seguridad
+        <label for="redes" >Redes informáticas y seguridad</label>
+    
+        <br>
+        <input type="checkbox" name="ciberseguridad" id="ciberseguridad" value="ciberseguridad">Ciberseguridad
+        <label for="ciberseguridad" >Ciberseguridad</label>
+        
+        <br>
+        <input type="checkbox" name="inteligencia_artificial" id="inteligencia_artificial" value="inteligencia_artificial">Inteligencia artificial
+        <label for="inteligencia_artificial" >Inteligencia artificial</label>
+        
+        <br><br>
+
+        <label for="valoracion">¿Cómo valoraría la calidad del curso del 1 al 10?</label>
+        <input type="number" name="valoracion" id="valoracion" min="1" max="10">
+
+        <br><br>
+
+        <label for="sugerencias">¿Tiene alguna sugerencia para mejorar el curso?</label>
+
+        <br></br>
+        <textarea name="sugerencias" id="sugerencias" rows="4" cols="50" maxlength="300"></textarea>
+
+        <br><br>
+        <button type="submit">Enviar encuesta</button>
+        <button type="reset">Borrar formulario</button>
+    </form>
 </body>
 </html>

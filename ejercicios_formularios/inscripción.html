@@ -1,11 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Inscripción curso verano CIFP</title>
 </head>
 <body>
-    
+    <h1>Formulario de inscripción al curso de verano del CIFP</h1>
+    <form action="#" method="post">
+        <!-- Datos personales -->
+        <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" id="nombre" required>
+
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" id="apellido" required>
+
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+
+            <label for="telefono">Teléfono</label>
+            <input type="tel" name="telefono" id="telefono" required>
+
+            <label for="fecha_nacimiento">Fecha de nacimiento</label>
+            <input type="date" name="fecha_nacimiento" id="fecha_nacimiento" required>
+        </fieldset>
+
+        <!-- Curso -->
+        <fieldset>
+            <legend>Curso</legend>
+
+            <label for="curso">Seleccione un curso</label>
+            <select id="curso" name="curso">
+                <option value="informática">Informática básica</option>
+                <option value="programación">Programación web</option>
+                <option value="redes">Redes informáticas y seguridad</option>
+                <option value="ciberseguridad">Ciberseguridad</option>
+                <option value="inteligencia_artificial">Inteligencia artificial</option>
+            </select>
+
+            <br></br>
+
+            <p>Seleccione el horario que más le convenga:</p>
+
+            <input type="radio" name="turno" id="mañana" value="mañana">
+            <label for="mañana">Mañana</label>
+
+            <input type="radio" name="turno" id="tarde" value="tarde">
+            <label for="tarde">Tarde</label>
+
+            <br></br>
+
+        <!--Política de privacidad-->
+            <input type="checkbox" name="privacidad" id="privacidad" required>
+            <label for="privacidad">Acepto la política de privacidad</label>
+        </fieldset>
+
+        <!-- Botón de envío y de borrar-->
+        <button type="submit">Enviar inscripción</button>
+        <button type="reset">Borrar formulario</button>
+    </form>
 </body>
 </html>

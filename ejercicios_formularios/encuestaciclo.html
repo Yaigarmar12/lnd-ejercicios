@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Encuesta de satisfacción</title>
+</head>
+<body>
+
+    <h1>Encuesta de satisfacción del ciclo</h1>
+
+    <form action="#" method="post">
+
+        <!-- Curso -->
+        <label for="curso">¿En qué curso estás?</label>
+        <select id="curso" name="curso">
+            <option value="1">1º ASIR</option>
+            <option value="2">2º ASIR</option>
+        </select>
+
+        <br><br>
+
+        <!-- Módulos -->
+        <p>¿Qué módulos te gustan más?</p>
+
+        <input type="checkbox" id="redes"
+               name="modulos[]" value="redes">
+        <label for="redes">Redes</label>
+
+        <br>
+
+        <input type="checkbox" id="sistemas"
+               name="modulos[]" value="sistemas">
+        <label for="sistemas">Sistemas Informáticos</label>
+
+        <br>
+
+        <input type="checkbox" id="lenguajes"
+               name="modulos[]" value="lenguajes">
+        <label for="lenguajes">Lenguajes de Marcas</label>
+
+        <br>
+
+        <input type="checkbox" id="base_datos"
+               name="modulos[]" value="base_datos">
+        <label for="base_datos">Base de Datos</label>
+
+        <br><br>
+
+        <!-- Valoración -->
+        <label for="valoracion">
+            Valora el ciclo del 1 al 10:
+        </label>
+
+        <input type="number" id="valoracion"
+               name="valoracion" min="1" max="10">
+
+        <br><br>
+
+        <!-- Sugerencias -->
+        <label for="sugerencias">
+            Escribe tus sugerencias:
+        </label>
+
+        <br>
+
+        <textarea id="sugerencias"
+                  name="sugerencias"
+                  maxlength="300"
+                  rows="5"
+                  cols="40"></textarea>
+
+        <br><br>
+
+        <button type="submit">Enviar encuesta</button>
+        <button type="reset">Borrar</button>
+
+    </form>
+
+</body>
+</html>
